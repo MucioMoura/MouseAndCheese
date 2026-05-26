@@ -1,0 +1,17 @@
+F:\projetodotnet\ProjetoDotNet\bin\Debug\net10.0-windows\ProjetoDotNet.exe
+F:\projetodotnet\ProjetoDotNet\bin\Debug\net10.0-windows\ProjetoDotNet.deps.json
+F:\projetodotnet\ProjetoDotNet\bin\Debug\net10.0-windows\ProjetoDotNet.runtimeconfig.json
+F:\projetodotnet\ProjetoDotNet\bin\Debug\net10.0-windows\ProjetoDotNet.dll
+F:\projetodotnet\ProjetoDotNet\bin\Debug\net10.0-windows\ProjetoDotNet.pdb
+F:\projetodotnet\ProjetoDotNet\obj\Debug\net10.0-windows\ProjetoDotNet.Form1.resources
+F:\projetodotnet\ProjetoDotNet\obj\Debug\net10.0-windows\ProjetoDotNet.Resources.resources
+F:\projetodotnet\ProjetoDotNet\obj\Debug\net10.0-windows\ProjetoDotNet.vbproj.GenerateResource.cache
+F:\projetodotnet\ProjetoDotNet\obj\Debug\net10.0-windows\ProjetoDotNet.GeneratedMSBuildEditorConfig.editorconfig
+F:\projetodotnet\ProjetoDotNet\obj\Debug\net10.0-windows\ProjetoDotNet.AssemblyInfoInputs.cache
+F:\projetodotnet\ProjetoDotNet\obj\Debug\net10.0-windows\ProjetoDotNet.AssemblyInfo.vb
+F:\projetodotnet\ProjetoDotNet\obj\Debug\net10.0-windows\ProjetoDotNet.vbproj.CoreCompileInputs.cache
+F:\projetodotnet\ProjetoDotNet\obj\Debug\net10.0-windows\ProjetoDotNet.dll
+F:\projetodotnet\ProjetoDotNet\obj\Debug\net10.0-windows\refint\ProjetoDotNet.dll
+F:\projetodotnet\ProjetoDotNet\obj\Debug\net10.0-windows\ProjetoDotNet.pdb
+F:\projetodotnet\ProjetoDotNet\obj\Debug\net10.0-windows\ProjetoDotNet.genruntimeconfig.cache
+F:\projetodotnet\ProjetoDotNet\obj\Debug\net10.0-windows\ref\ProjetoDotNet.dll
