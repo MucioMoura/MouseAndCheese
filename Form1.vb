@@ -5,14 +5,17 @@ Public Class Form1
         lblQueijos.BackColor = Color.FromArgb(128, 0, 0, 0)
         panelLoja.BackColor = Color.FromArgb(128, 0, 0, 0)
         lblQPM.BackColor = Color.FromArgb(128, 0, 0, 0)
+        lblQPM.Text = "Queijos por mordida = " & queijosPorClick.ToString("F2")
+        btnMordida.Text = "$" & precoMordida.ToString("F2")
+        btnRato.Text = "$" & precoRato.ToString("F2")
     End Sub
 
     Dim queijos As Single = 0
     Dim queijosPorClick As Single = 1
     Dim queijosPorSegundo As Single = 0
-    Dim precoMordida As Single = 20
+    Dim precoMordida As Single = 10
     Dim qtMordida As Integer = 0
-    Dim precoRato As Single = 100
+    Dim precoRato As Single = 50
     Dim qtRato As Integer = 0
     Dim lblHitMarker As New List(Of Label)
     Dim random As New Random()

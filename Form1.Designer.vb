@@ -114,7 +114,7 @@ Partial Class Form1
         btnRato.Name = "btnRato"
         btnRato.Size = New Size(109, 28)
         btnRato.TabIndex = 8
-        btnRato.Text = "$100.00"
+        btnRato.Text = "$0.00"
         btnRato.UseVisualStyleBackColor = True
         ' 
         ' lblQtMordida
@@ -151,7 +151,7 @@ Partial Class Form1
         btnMordida.Name = "btnMordida"
         btnMordida.Size = New Size(109, 28)
         btnMordida.TabIndex = 5
-        btnMordida.Text = "$20.00"
+        btnMordida.Text = "$0.00"
         btnMordida.UseVisualStyleBackColor = True
         ' 
         ' btnLoja
@@ -176,9 +176,9 @@ Partial Class Form1
         lblQPM.Location = New Point(39, 53)
         lblQPM.Margin = New Padding(30, 5, 30, 5)
         lblQPM.Name = "lblQPM"
-        lblQPM.Size = New Size(260, 17)
+        lblQPM.Size = New Size(266, 17)
         lblQPM.TabIndex = 5
-        lblQPM.Text = "Queijos por mordida = 1.00"
+        lblQPM.Text = "Queijos por mordida = 0.00"
         ' 
         ' timerRato
         ' 

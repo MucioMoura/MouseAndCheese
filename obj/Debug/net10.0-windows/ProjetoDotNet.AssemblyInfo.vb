@@ -16,7 +16,7 @@ Imports System.Reflection
 <Assembly: System.Reflection.AssemblyCompanyAttribute("ProjetoDotNet"),  _
  Assembly: System.Reflection.AssemblyConfigurationAttribute("Debug"),  _
  Assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0"),  _
- Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+57bb4752fb1c4bfde8ac1759f7778bc73c99d900"),  _
+ Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0db3bbd04c546e41653d08f886f8747b48828723"),  _
  Assembly: System.Reflection.AssemblyProductAttribute("ProjetoDotNet"),  _
  Assembly: System.Reflection.AssemblyTitleAttribute("ProjetoDotNet"),  _
  Assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0"),  _
