@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "F:\\projetodotnet\\ProjetoDotNet\\ProjetoDotNet.vbproj": {}
+    "F:\\MouseAndCheese\\ProjetoDotNet.vbproj": {}
   },
   "projects": {
-    "F:\\projetodotnet\\ProjetoDotNet\\ProjetoDotNet.vbproj": {
+    "F:\\MouseAndCheese\\ProjetoDotNet.vbproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\projetodotnet\\ProjetoDotNet\\ProjetoDotNet.vbproj",
+        "projectUniqueName": "F:\\MouseAndCheese\\ProjetoDotNet.vbproj",
         "projectName": "ProjetoDotNet",
-        "projectPath": "F:\\projetodotnet\\ProjetoDotNet\\ProjetoDotNet.vbproj",
+        "projectPath": "F:\\MouseAndCheese\\ProjetoDotNet.vbproj",
         "packagesPath": "C:\\Users\\mucio\\.nuget\\packages\\",
-        "outputPath": "F:\\projetodotnet\\ProjetoDotNet\\obj\\",
+        "outputPath": "F:\\MouseAndCheese\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\mucio\\AppData\\Roaming\\NuGet\\NuGet.Config",

@@ -22,6 +22,7 @@ Partial Class Form1
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
+        components = New ComponentModel.Container()
         Clicker = New PictureBox()
         lblQueijos = New Label()
         panelLoja = New Panel()
@@ -33,6 +34,8 @@ Partial Class Form1
         btnMordida = New Button()
         btnLoja = New Button()
         lblQPM = New Label()
+        timerRato = New Timer(components)
+        timerHitMarker = New Timer(components)
         CType(Clicker, ComponentModel.ISupportInitialize).BeginInit()
         panelLoja.SuspendLayout()
         SuspendLayout()
@@ -73,7 +76,7 @@ Partial Class Form1
         panelLoja.Location = New Point(39, 113)
         panelLoja.Margin = New Padding(30, 5, 30, 30)
         panelLoja.Name = "panelLoja"
-        panelLoja.Size = New Size(321, 330)
+        panelLoja.Size = New Size(321, 137)
         panelLoja.TabIndex = 3
         panelLoja.Visible = False
         ' 
@@ -81,6 +84,7 @@ Partial Class Form1
         ' 
         lblQtRato.AutoSize = True
         lblQtRato.BackColor = Color.Transparent
+        lblQtRato.Enabled = False
         lblQtRato.Font = New Font("ROG Fonts", 9F)
         lblQtRato.ForeColor = Color.White
         lblQtRato.Location = New Point(26, 101)
@@ -93,6 +97,7 @@ Partial Class Form1
         ' 
         lblRato.AutoSize = True
         lblRato.BackColor = Color.Transparent
+        lblRato.Enabled = False
         lblRato.Font = New Font("ROG Fonts", 9F)
         lblRato.ForeColor = Color.White
         lblRato.Location = New Point(26, 87)
@@ -103,6 +108,7 @@ Partial Class Form1
         ' 
         ' btnRato
         ' 
+        btnRato.Enabled = False
         btnRato.Font = New Font("ROG Fonts", 9F)
         btnRato.Location = New Point(199, 87)
         btnRato.Name = "btnRato"
@@ -115,6 +121,7 @@ Partial Class Form1
         ' 
         lblQtMordida.AutoSize = True
         lblQtMordida.BackColor = Color.Transparent
+        lblQtMordida.Enabled = False
         lblQtMordida.Font = New Font("ROG Fonts", 9F)
         lblQtMordida.ForeColor = Color.White
         lblQtMordida.Location = New Point(26, 44)
@@ -127,6 +134,7 @@ Partial Class Form1
         ' 
         lblMordida.AutoSize = True
         lblMordida.BackColor = Color.Transparent
+        lblMordida.Enabled = False
         lblMordida.Font = New Font("ROG Fonts", 9F)
         lblMordida.ForeColor = Color.White
         lblMordida.Location = New Point(26, 30)
@@ -137,6 +145,7 @@ Partial Class Form1
         ' 
         ' btnMordida
         ' 
+        btnMordida.Enabled = False
         btnMordida.Font = New Font("ROG Fonts", 9F)
         btnMordida.Location = New Point(199, 30)
         btnMordida.Name = "btnMordida"
@@ -171,6 +180,15 @@ Partial Class Form1
         lblQPM.TabIndex = 5
         lblQPM.Text = "Queijos por mordida = 1.00"
         ' 
+        ' timerRato
+        ' 
+        timerRato.Enabled = True
+        ' 
+        ' timerHitMarker
+        ' 
+        timerHitMarker.Enabled = True
+        timerHitMarker.Interval = 20
+        ' 
         ' Form1
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
@@ -183,6 +201,7 @@ Partial Class Form1
         Controls.Add(panelLoja)
         Controls.Add(lblQueijos)
         Controls.Add(Clicker)
+        FormBorderStyle = FormBorderStyle.Fixed3D
         Name = "Form1"
         Text = "Form1"
         CType(Clicker, ComponentModel.ISupportInitialize).EndInit()
@@ -203,5 +222,7 @@ Partial Class Form1
     Friend WithEvents btnRato As Button
     Friend WithEvents lblQtMordida As Label
     Friend WithEvents lblQPM As Label
+    Friend WithEvents timerRato As Timer
+    Friend WithEvents timerHitMarker As Timer
 
 End Class

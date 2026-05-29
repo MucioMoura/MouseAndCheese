@@ -1,14 +1,14 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "F:\\projetodotnet\\ProjetoDotNet\\",
+  "WorkspaceRootPath": "F:\\MouseAndCheese\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2DFE1574-C021-461B-8F78-C316F9A05BC7}|ProjetoDotNet.vbproj|f:\\projetodotnet\\projetodotnet\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
-      "RelativeMoniker": "D:0:0:{2DFE1574-C021-461B-8F78-C316F9A05BC7}|ProjetoDotNet.vbproj|solutionrelative:form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+      "AbsoluteMoniker": "D:0:0:{269F9CDD-5041-DF29-4FC7-AADCABC0A0EA}|ProjetoDotNet.vbproj|f:\\mouseandcheese\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{269F9CDD-5041-DF29-4FC7-AADCABC0A0EA}|ProjetoDotNet.vbproj|solutionrelative:form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2DFE1574-C021-461B-8F78-C316F9A05BC7}|ProjetoDotNet.vbproj|f:\\projetodotnet\\projetodotnet\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{2DFE1574-C021-461B-8F78-C316F9A05BC7}|ProjetoDotNet.vbproj|solutionrelative:form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+      "AbsoluteMoniker": "D:0:0:{269F9CDD-5041-DF29-4FC7-AADCABC0A0EA}|ProjetoDotNet.vbproj|f:\\mouseandcheese\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{269F9CDD-5041-DF29-4FC7-AADCABC0A0EA}|ProjetoDotNet.vbproj|solutionrelative:form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     }
   ],
   "DocumentGroupContainers": [
@@ -24,9 +24,9 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Form1.vb [Projeto]",
-              "DocumentMoniker": "F:\\projetodotnet\\ProjetoDotNet\\Form1.vb",
+              "DocumentMoniker": "F:\\MouseAndCheese\\Form1.vb",
               "RelativeDocumentMoniker": "Form1.vb",
-              "ToolTip": "F:\\projetodotnet\\ProjetoDotNet\\Form1.vb [Projeto]",
+              "ToolTip": "F:\\MouseAndCheese\\Form1.vb [Projeto]",
               "RelativeToolTip": "Form1.vb [Projeto]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-05-26T01:15:51.843Z",
@@ -37,11 +37,11 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Form1.vb",
-              "DocumentMoniker": "F:\\projetodotnet\\ProjetoDotNet\\Form1.vb",
+              "DocumentMoniker": "F:\\MouseAndCheese\\Form1.vb",
               "RelativeDocumentMoniker": "Form1.vb",
-              "ToolTip": "F:\\projetodotnet\\ProjetoDotNet\\Form1.vb",
+              "ToolTip": "F:\\MouseAndCheese\\Form1.vb",
               "RelativeToolTip": "Form1.vb",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAgwAYAAAA3AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-05-26T01:42:44.963Z",
               "IsPinned": true,
